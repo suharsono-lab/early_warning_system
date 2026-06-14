@@ -1,0 +1,64 @@
+import streamlit as st
+
+angkatan = st.number_input(
+    "Angkatan",
+    2023,
+    2030,
+    2025
+)
+
+semester = st.number_input(
+    "Semester",
+    1,
+    8,
+    2
+)
+
+ipk = st.number_input(
+    "IPK",
+    0.0,
+    4.0,
+    3.0
+)
+
+aktivitas = st.number_input(
+    "Aktivitas",
+    0.0,
+    100.0,
+    80.0
+)
+
+tugas = st.number_input(
+    "Tugas",
+    0.0,
+    100.0,
+    75.0
+)
+
+uts = st.number_input(
+    "UTS",
+    0.0,
+    100.0,
+    70.0
+)
+
+uas = st.number_input(
+    "UAS",
+    0.0,
+    100.0,
+    72.0
+)
+
+keaktifan = st.number_input(
+    "Keaktifan Kelas",
+    0.0,
+    100.0,
+    80.0
+)
+
+praktikum = st.number_input(
+    "Nilai Praktikum",
+    0.0,
+    100.0,
+    78.0
+)
